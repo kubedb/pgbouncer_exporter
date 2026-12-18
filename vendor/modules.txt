@@ -11,7 +11,7 @@ github.com/cespare/xxhash/v2
 github.com/golang/protobuf/proto
 # github.com/konsorten/go-windows-terminal-sequences v1.0.1
 github.com/konsorten/go-windows-terminal-sequences
-# github.com/lib/pq v1.2.0
+# github.com/lib/pq v1.10.9
 github.com/lib/pq
 github.com/lib/pq/oid
 github.com/lib/pq/scram
