@@ -13,7 +13,9 @@ concurrency:
 jobs:
   build:
     name: Build
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-24.04
+    permissions:
+      packages: write
     steps:
       - uses: actions/checkout@v1
 
@@ -37,5 +39,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build
+        env:
+          APPSCODE_ENV: prod
         run: |
           make release
